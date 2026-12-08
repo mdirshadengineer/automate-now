@@ -5,6 +5,7 @@ Releases use [Changesets](https://github.com/changesets/changesets) and [`.githu
 All public packages publish under the **`@automate-now`** scope (npm organization `automate-now`):
 
 Example packages:
+* TypeScript configs → `@automate-now/typescript` (`packages/typescript/pkg`)
 * CLI → `@automate-now/cli` (when added)
 * SDK → `@automate-now/sdk` (when added)
 
@@ -47,7 +48,7 @@ Do this on the workspace package (`packages/<name>/package.json`), which is what
 6. Put peer dependencies such as `react` in `peerDependencies` when the app and the library must share one copy.
 7. Add the public readme. If the package uses the `pkg/` layout, also add `packages/*/pkg` to the Bun `workspaces` list. Changesets ignores a nested `pkg/package.json` until that directory is a workspace.
 
-Leave `apps/web` private. Leave `@automate-now/ui` private until it has a build and a public API. Leave `@automate-now/typescript` private.
+Leave `apps/web` private. Leave `@automate-now/ui` private until it has a build and a public API. Publish `@automate-now/typescript` from `packages/typescript/pkg`.
 
 ## First publish and trusted publishing
 
