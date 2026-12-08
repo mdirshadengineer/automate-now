@@ -7,7 +7,7 @@
     "build": "bun run --bun turbo build",
     "dev": "bun run --bun turbo dev",
     "start": "bun run --bun turbo start",
-    "check:types": "bun run --bun tsc --noEmit -p tsconfig.json && bun run --bun turbo check:types",
+    "check:types": "bun run --bun turbo check:types",
     "check:codestyle": "bun run --bun biome check",
     "check:all": "bun check:types && bun check:codestyle",
     "check:commit-message": "bun run --bun commitlint",
@@ -21,8 +21,7 @@
   "workspaces": {
     "packages": [
       "apps/*",
-      "packages/*",
-      "packages/*/pkg"
+      "packages/*"
     ],
     "catalog": {
       "@tailwindcss/postcss": "4.3.5",

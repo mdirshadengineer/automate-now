@@ -1,0 +1,10 @@
+{
+  "extends": "@automate-now/typescript/react-library.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src"]
+}
