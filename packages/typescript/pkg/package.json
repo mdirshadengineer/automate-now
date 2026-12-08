@@ -1,0 +1,27 @@
+{
+  "name": "@automate-now/typescript",
+  "version": "0.0.0",
+  "description": "Shared TypeScript config for the automate-now monorepo.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    "./base.json": "./dist/base.json",
+    "./next-base.json": "./dist/next-base.json",
+    "./nextjs.json": "./dist/nextjs.json",
+    "./react-library.json": "./dist/react-library.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mdirshadengineer/automate-now.git",
+    "directory": "packages/typescript/pkg"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

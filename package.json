@@ -1,0 +1,53 @@
+{
+  "name": "automate-now",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prepare": "simple-git-hooks",
+    "build": "bun run --bun turbo build",
+    "dev": "bun run --bun turbo dev",
+    "start": "bun run --bun turbo start",
+    "check:types": "bun run --bun tsc --noEmit -p tsconfig.json && bun run --bun turbo check:types",
+    "check:codestyle": "bun run --bun biome check",
+    "check:all": "bun check:types && bun check:codestyle",
+    "check:commit-message": "bun run --bun commitlint",
+    "fix:codestyle": "bun run --bun biome check --write",
+    "version-packages": "changeset version",
+    "release": "changeset publish"
+  },
+  "simple-git-hooks": {
+    "commit-msg": "bun run --bun commitlint --edit $1"
+  },
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*",
+      "packages/*/pkg"
+    ],
+    "catalog": {
+      "@tailwindcss/postcss": "4.3.5",
+      "@types/node": "20.19.43",
+      "@types/react": "19.3.3",
+      "@types/react-dom": "19.3.0",
+      "lucide-react": "1.84.0",
+      "next": "16.4.6",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "typescript": "7.0.2"
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@changesets/changelog-github": "2.0.0",
+    "@changesets/cli": "3.1.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/format": "21.3.0",
+    "@commitlint/types": "21.3.0",
+    "@types/bun": "1.4.5",
+    "simple-git-hooks": "2.14.0",
+    "turbo": "2.11.13",
+    "typescript": "catalog:"
+  },
+  "packageManager": "bun@1.4.5"
+}
