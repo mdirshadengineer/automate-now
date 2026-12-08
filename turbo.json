@@ -16,6 +16,10 @@
     "start": {
       "cache": false,
       "persistent": true
+    },
+    "@automate-now/typescript-src#build": {
+      "dependsOn": ["^build"],
+      "outputs": ["pkg/dist/**"]
     }
   }
 }

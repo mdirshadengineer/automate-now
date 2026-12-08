@@ -1,0 +1,9 @@
+{
+  "name": "@automate-now/typescript-src",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p pkg/dist && cp base.json next-base.json nextjs.json react-library.json pkg/dist/"
+  }
+}
