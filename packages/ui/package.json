@@ -1,6 +1,6 @@
 {
   "name": "@automate-now/ui",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Shared UI components for automate-now.",
   "type": "module",
   "license": "Apache-2.0",
